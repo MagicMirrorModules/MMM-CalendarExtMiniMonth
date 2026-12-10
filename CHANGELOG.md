@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.1.0](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth/compare/v1.0.3...v1.1.0) (2026-12-10)
+
+### Added
+
+* **config:** add module config schema ([9d3aba9](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth/commit/9d3aba912d747a67ff820e30939c7e55eb5d1029))
+
+### Chores
+
+* add missing author ([f8f4ed1](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth/commit/f8f4ed1f5ebbbbbcab0fa39148c58af73ffc7ee1))
+* update devDependencies ([ebc21f7](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth/commit/ebc21f7180fd58a16c01f9e918f4b901163534f0))
+
+### Code Refactoring
+
+* solve new linter issue ([711a93f](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth/commit/711a93f4cd569ef4113b9cab482823f08a11f59c))
+
 ## [1.0.3](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth/compare/v1.0.2...v1.0.3) (2026-10-10)
 
 ### Fixed
