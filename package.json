@@ -4,6 +4,7 @@
   "type": "commonjs",
   "description": "Mini month view module of MagicMirror².",
   "main": "MMM-CalendarExtMiniMonth.js",
+  "author": "eouia",
   "scripts": {
     "demo": "cd ../../ && MM_CONFIG_FILE=modules/MMM-CalendarExtMiniMonth/demo.config.js node --run start:dev",
     "lint": "eslint && prettier . --check",
