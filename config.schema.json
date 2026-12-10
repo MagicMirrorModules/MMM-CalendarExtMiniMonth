@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "locale": {
+      "type": ["string", "null"],
+      "default": null,
+      "description": "Locale used for month and weekday labels; null uses the MagicMirror locale"
+    },
+    "dynamicEventColor": {
+      "oneOf": [
+        {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "string" }
+        },
+        { "type": "null" }
+      ],
+      "default": ["#333", "#F3F"],
+      "description": "CSS fill and border colors for event counts; null disables the gradient fill"
+    },
+    "refreshInterval": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 600000,
+      "description": "Calendar refresh interval in milliseconds"
+    },
+    "titleFormat": {
+      "type": ["string", "null"],
+      "enum": ["MMMM", "MMM", null],
+      "default": "MMMM",
+      "description": "Month title format"
+    },
+    "weekdayFormat": {
+      "type": ["string", "null"],
+      "enum": ["dd", "ddd", "dddd", null],
+      "default": "dd",
+      "description": "Weekday label format"
+    },
+    "dateFormat": {
+      "type": "string",
+      "enum": ["D", "Do", "DD"],
+      "default": "D",
+      "description": "Day number format"
+    },
+    "calendars": {
+      "type": "array",
+      "default": [],
+      "items": { "type": "string" },
+      "description": "Calendar names to include; an empty array includes all calendars"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["CALENDAR", "CALEXT2"],
+      "default": "CALENDAR",
+      "description": "Event source"
+    }
+  }
+}
