@@ -304,7 +304,8 @@ Module.register('MMM-CalendarExtMiniMonth', {
       index = new Date(index.getFullYear(), index.getMonth(), index.getDate() + 1)
     }
     this.maxEventCounts = Math.max.apply(
-      Math, slots.map(function (o) { return o.events.length }),
+      Math,
+      slots.map(function (o) { return o.events.length }),
     )
     return slots
   },
